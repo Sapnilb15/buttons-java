@@ -23,7 +23,7 @@ public class ButtonDemo extends JFrame {
         SecretsButton secretsButton = new SecretsButton("Secrets","https://www.youtube.com/watch?v=vJQhI8gIsJI");
         CosineDrawingButton drawingButton = new CosineDrawingButton("Cosine Plotter");
 
-        // Add buttons to the frame
+        // Add buttons to the frame.
         add(txStateURLButton);
         add(srpButton);
         add(ocpButton);
