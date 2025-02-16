@@ -35,7 +35,7 @@ public class ButtonDemo extends JFrame {
     }
 
     public static void main(String[] args) {
-        // Create and show the UI
+        // Create and show the UI.
         SwingUtilities.invokeLater(() -> {
             ButtonDemo demo = new ButtonDemo();
             demo.setVisible(true);
