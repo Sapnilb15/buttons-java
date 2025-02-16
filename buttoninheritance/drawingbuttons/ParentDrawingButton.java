@@ -5,21 +5,16 @@ import java.awt.event.ActionEvent;
 import java.awt.event.ActionListener;
 import javax.swing.*;
 
-public class ParentDrawingButton {
-
+public abstract class ParentDrawingButton extends ButtonUI implements ActionListener {
 
     public ParentDrawingButton(String text) {
         super(text);
         addActionListener(this);
     }
 
-    // Method  to be overridden by subclasses that will specify what drawing function will be added 
-    // to the plotter window (plotterFrame)
-    protected void plotter(JFrame plotterFrame) {
-        // No default implementation (an implementation is provided by the children)
-        // Does this violate Liskoff substituion principle?
-    }
-    
+    // Abstract method to be implemented by subclasses
+    protected void plotter(JFrame plotterFrame){}
+
     // Launch the plotter window when the button is clicked.
     @Override
     public void actionPerformed(ActionEvent e) {
