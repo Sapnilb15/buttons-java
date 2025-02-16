@@ -1,7 +1,7 @@
 package buttoninheritance;
 
-//import buttoninheritance.drawingbuttons.CosineDrawingButton;
-//import buttoninheritance.urlbuttons.OCPButton;
+import buttoninheritance.drawingbuttons.CosineDrawingButton;
+import buttoninheritance.urlbuttons.OCPButton;
 import buttoninheritance.urlbuttons.ParentURLButton;
 import buttoninheritance.urlbuttons.SRPButton;
 import buttoninheritance.urlbuttons.SecretsButton;
@@ -19,16 +19,16 @@ public class ButtonDemo extends JFrame {
         // Create buttons
         ParentURLButton txStateURLButton = new ParentURLButton("TxState","https://www.txst.edu/");
         SRPButton srpButton = new SRPButton("SRP","https://www.youtube.com/watch?v=MPp4A4F6rQI&t=359s");
-        //OCPButton ocpButton = new OCPButton("OCP","https://www.youtube.com/watch?v=j9G-1TF9KkQ");
+        OCPButton ocpButton = new OCPButton("OCP","https://www.youtube.com/watch?v=j9G-1TF9KkQ");
         SecretsButton secretsButton = new SecretsButton("Secrets","https://www.youtube.com/watch?v=vJQhI8gIsJI");
-        //ParentDrawingButton drawingButton = new CosineDrawingButton("Cosine Plotter");
+        CosineDrawingButton drawingButton = new CosineDrawingButton("Cosine Plotter");
 
         // Add buttons to the frame.
         add(txStateURLButton);
         add(srpButton);
-        //add(ocpButton);
+        add(ocpButton);
         add(secretsButton);
-        //add(drawingButton);
+        add(drawingButton);
     }
 
     public static void main(String[] args) {
